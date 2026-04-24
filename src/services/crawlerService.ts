@@ -1,4 +1,3 @@
-import { chromium } from 'playwright';
 import path from 'path';
 import { performance } from 'perf_hooks';
 import { launchBrowser, createContext } from '../core/browser';
@@ -7,6 +6,7 @@ import { extractPageData } from '../core/extractor';
 import { saveHtml, saveScreenshot, saveJson, ensureDir } from '../utils/fileHelper';
 import log from '../utils/logger';
 import { CrawlResult, CrawlTarget } from '../types';
+import { Browser } from 'playwright';
 
 /**
  * CRAWLER SERVICE
@@ -19,7 +19,7 @@ const OUT_DIR = path.join(process.cwd(), 'output_results');
 /**
  * Fungsi untuk meng-crawl satu website secara mendalam.
  */
-export async function crawlOne(browser: any, target: CrawlTarget): Promise<CrawlResult> {
+export async function crawlOne(browser: Browser, target: CrawlTarget): Promise<CrawlResult> {
   log.info(`[${target.name}] → ${target.url}`);
   const start = performance.now();
 
@@ -72,7 +72,7 @@ export async function crawlOne(browser: any, target: CrawlTarget): Promise<Crawl
     result.files.screenshot = await saveScreenshot(page, OUT_DIR, target.name);
 
     if (result.data) {
-        log.success(`[${target.name}] Selesai (${result.detectedType}) — ${result.data.content.wordCount} kata, ${result.data.links.totalUnique} link`);
+      log.success(`[${target.name}] Selesai (${result.detectedType}) — ${result.data.content.wordCount} kata, ${result.data.links.totalUnique} link`);
     }
   } catch (err: any) {
     log.error(`[${target.name}] Gagal: ${err.message}`);
@@ -93,22 +93,24 @@ export async function crawlOne(browser: any, target: CrawlTarget): Promise<Crawl
  */
 export async function crawlMany(targets: CrawlTarget[]): Promise<CrawlResult[]> {
   await ensureDir(OUT_DIR);
-  
   // Launch browser satu kali saja (biar hemat resource)
   const browser = await launchBrowser();
-
   const results: CrawlResult[] = [];
-  for (const target of targets) {
-    // Jalankan satu-satu biar stabil
-    results.push(await crawlOne(browser, target));
+
+  try {
+    for (const target of targets) {
+      // Jalankan satu-satu biar stabil
+      results.push(await crawlOne(browser, target));
+    }
+
+    // Simpan ringkasan semua hasil ke satu file JSON
+    await saveJson(OUT_DIR, 'crawl_summary', results);
+  } finally {
+    // Tutup browser agar tidak memory leak
+    await browser.close();
   }
 
-  await browser.close();
-
-  // Simpan ringkasan semua hasil ke satu file JSON
-  await saveJson(OUT_DIR, 'crawl_summary', results);
   return results;
 }
-
 
 export { OUT_DIR };
