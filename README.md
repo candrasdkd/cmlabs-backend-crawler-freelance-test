@@ -46,6 +46,10 @@ npm run dev
 ```
 Server akan berjalan di `http://localhost:3000`.
 
+### 📖 Dokumentasi API (Swagger)
+Setelah server berjalan, kamu bisa mengakses dokumentasi interaktif (Swagger UI) di:
+👉 **[http://localhost:3000/api-docs](http://localhost:3000/api-docs)**
+
 ---
 
 ## 🌐 Dokumentasi API

@@ -2,6 +2,9 @@ import express, { Request, Response, NextFunction } from 'express';
 import path from 'path';
 import log from '../utils/logger';
 
+import swaggerUi from 'swagger-ui-express';
+import { swaggerSpec } from './swagger';
+
 import crawlRoutes from './routes/crawl.routes';
 import resultsRoutes from './routes/results.routes';
 
@@ -26,6 +29,7 @@ app.use(express.urlencoded({ extended: false }));
 app.use('/results', express.static(OUT_DIR));
 
 // ── 3. Registrasi Routes ─────────────────────────────────────────────────────
+app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 app.use('/crawl', crawlRoutes);    // Semua yang diawali /crawl
 app.use('/results', resultsRoutes); // Semua yang diawali /results
 

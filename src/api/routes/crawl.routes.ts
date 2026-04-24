@@ -8,9 +8,34 @@ import { CrawlResult, CrawlResponse } from '../../types';
 const router = Router();
 
 /**
- * 1. POST /crawl
- * Endpoint untuk meng-crawl daftar URL kustom yang dikirim di body request.
- * Cocok untuk integrasi dengan aplikasi lain yang dinamis.
+ * @openapi
+ * /crawl:
+ *   post:
+ *     summary: Crawl daftar URL kustom
+ *     description: Mengirimkan daftar target untuk di-crawl secara mendalam. Mendukung SPA, SSR, dan PWA.
+ *     requestBody:
+ *       required: true
+ *       content:
+ *         application/json:
+ *           schema:
+ *             type: object
+ *             properties:
+ *               targets:
+ *                 type: array
+ *                 items:
+ *                   type: object
+ *                   properties:
+ *                     name:
+ *                       type: string
+ *                       example: "github"
+ *                     url:
+ *                       type: string
+ *                       example: "https://github.com"
+ *     responses:
+ *       200:
+ *         description: Crawling berhasil diselesaikan.
+ *       400:
+ *         description: Format request tidak valid.
  */
 router.post('/', validateCrawlBody, async (req: Request, res: Response) => {
   const { targets } = req.body;
@@ -26,9 +51,14 @@ router.post('/', validateCrawlBody, async (req: Request, res: Response) => {
 });
 
 /**
- * 2. GET /crawl/preset
- * Endpoint instan untuk meng-crawl 3 target default (CMLabs, Sequence, GitHub).
- * Berguna untuk testing cepat tanpa harus kirim body request.
+ * @openapi
+ * /crawl/preset:
+ *   get:
+ *     summary: Crawl target default
+ *     description: Menjalankan crawler untuk target CMLabs, Sequence, dan GitHub secara otomatis.
+ *     responses:
+ *       200:
+ *         description: Berhasil meng-crawl target default.
  */
 router.get('/preset', async (_req: Request, res: Response) => {
   log.info('GET /crawl/preset — menjalankan target default');

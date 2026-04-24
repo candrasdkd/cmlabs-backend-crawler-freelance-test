@@ -2,7 +2,7 @@
   {
     "name": "cmlabs",
     "url": "https://cmlabs.co",
-    "crawledAt": "2026-04-24T14:16:01.958Z",
+    "crawledAt": "2026-04-24T14:18:45.211Z",
     "detectedType": "ssr",
     "techStack": [
       "Bootstrap",
@@ -873,12 +873,12 @@
     },
     "status": "success",
     "error": null,
-    "durationMs": 9961
+    "durationMs": 9680
   },
   {
     "name": "sequence",
     "url": "https://sequence.day",
-    "crawledAt": "2026-04-24T14:16:11.912Z",
+    "crawledAt": "2026-04-24T14:18:54.718Z",
     "detectedType": "ssr",
     "techStack": [
       "Service Worker"
@@ -1467,11 +1467,11 @@
         "forms": []
       },
       "assets": {
-        "scripts": 28,
+        "scripts": 8,
         "inlineScripts": 16,
         "stylesheets": 3,
         "inlineStyles": 1,
-        "totalDOMNodes": 421
+        "totalDOMNodes": 401
       },
       "hreflang": []
     },
@@ -1481,12 +1481,12 @@
     },
     "status": "success",
     "error": null,
-    "durationMs": 3721
+    "durationMs": 3799
   },
   {
     "name": "github",
     "url": "https://github.com",
-    "crawledAt": "2026-04-24T14:16:15.629Z",
+    "crawledAt": "2026-04-24T14:18:58.524Z",
     "detectedType": "pwa",
     "techStack": [
       "Shopify",
@@ -2113,11 +2113,11 @@
         ]
       },
       "assets": {
-        "scripts": 66,
+        "scripts": 51,
         "inlineScripts": 7,
         "stylesheets": 35,
         "inlineStyles": 5,
-        "totalDOMNodes": 1920
+        "totalDOMNodes": 1905
       },
       "hreflang": [
         {
@@ -2152,6 +2152,6 @@
     },
     "status": "success",
     "error": null,
-    "durationMs": 12464
+    "durationMs": 9436
   }
 ]

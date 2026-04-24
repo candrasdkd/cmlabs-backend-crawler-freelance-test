@@ -12,9 +12,14 @@ const OUT_DIR = path.join(process.cwd(), 'output_results');
  */
 
 /**
- * 1. GET /results
- * Mengembalikan daftar semua file .html yang ada di folder output_results.
- * User bisa melihat link mana saja yang sudah berhasil di-crawl.
+ * @openapi
+ * /results:
+ *   get:
+ *     summary: List semua file HTML hasil crawl
+ *     description: Mengambil daftar file .html yang sudah disimpan di folder output.
+ *     responses:
+ *       200:
+ *         description: Berhasil mengambil daftar file.
  */
 router.get('/', async (_req: Request, res: Response) => {
   // Ambil daftar file dari folder output
@@ -31,9 +36,16 @@ router.get('/', async (_req: Request, res: Response) => {
 });
 
 /**
- * 2. GET /results/summary
- * Membaca file 'crawl_summary.json' dan mengirimkan isinya sebagai response.
- * Berisi data lengkap SEO, Tech Stack, dll dari sesi crawling terakhir.
+ * @openapi
+ * /results/summary:
+ *   get:
+ *     summary: Ambil ringkasan JSON terakhir
+ *     description: Mengambil data teknis lengkap dari sesi crawling terakhir (crawl_summary.json).
+ *     responses:
+ *       200:
+ *         description: Berhasil mengambil data summary.
+ *       404:
+ *         description: File summary belum ditemukan.
  */
 router.get('/summary', async (_req: Request, res: Response) => {
   try {
