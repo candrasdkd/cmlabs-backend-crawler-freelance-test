@@ -2,58 +2,2156 @@
   {
     "name": "cmlabs",
     "url": "https://cmlabs.co",
+    "crawledAt": "2026-04-24T12:19:17.504Z",
     "detectedType": "ssr",
-    "htmlFile": "cmlabs.html",
-    "screenshotFile": "cmlabs.png",
-    "metadata": {
-      "title": "Professional and Reliable SEO Agency Indonesia - cmlabs",
-      "h1": [
-        "cmlabs SEO Agency Indonesia:\nSupervene Search Odyssey"
+    "techStack": [
+      "Bootstrap",
+      "Facebook Pixel",
+      "Google Tag Manager",
+      "Shopify",
+      "Laravel/Rails (CSRF)",
+      "Service Worker"
+    ],
+    "data": {
+      "seo": {
+        "title": "Professional and Reliable SEO Agency Indonesia - cmlabs",
+        "metaDescription": "cmlabs is an SEO Agency Indonesia offering various services to enhance your organic traffic, visibility, and authority. Be the market leader now!",
+        "keywords": "",
+        "robots": "index,follow",
+        "canonical": "https://cmlabs.co/en-id",
+        "charset": "UTF-8",
+        "lang": "en",
+        "viewport": "width=device-width, initial-scale=1.0",
+        "themeColor": ""
+      },
+      "openGraph": {
+        "url": "https://cmlabs.co/en-id",
+        "type": "website",
+        "title": "Professional and Reliable SEO Agency Indonesia - cmlabs",
+        "description": "cmlabs is an SEO Agency Indonesia offering various services to enhance your organic traffic, visibility, and authority. Be the market leader now!",
+        "image": "https://s3-cdn.cmlabs.co/illustration/cmlabs-default-og-image.webp"
+      },
+      "twitterCard": {},
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Qualified SEO Services | Content Writing | Backlink - cmlabs",
+          "image": "https://cmlabs.co/media/logos/new/new-logo-default.png",
+          "dateCreated": "2022-01-07T00:00:00+07:00",
+          "datePublished": "2022-01-07T00:00:00+07:00",
+          "dateModified": "2022-09-08T00:00:00+07:00",
+          "publisher": {
+            "@type": "Organization",
+            "name": "cmlabs",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://cmlabs.co/media/logos/new/new-logo-default.png"
+            }
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "home",
+              "item": "https://cmlabs.co/en-id"
+            }
+          ]
+        }
       ],
-      "description": "cmlabs is an SEO Agency Indonesia offering various services to enhance your organic traffic, visibility, and authority. Be the market leader now!",
-      "linkCount": 464,
-      "hasManifest": false
+      "headings": {
+        "h1": [
+          "cmlabs SEO Agency Indonesia:\nSupervene Search Odyssey"
+        ],
+        "h2": [
+          "Trusted by great companies",
+          "Showcase your products & services across search results!",
+          "Traffic Projection Calculator",
+          "Join 20+ companies that went beyond their goals with our multi-collaboration teams",
+          "Join 20+ companies that went beyond their goals with our multi-collaboration teams",
+          "In our clients' words"
+        ],
+        "h3": [
+          "99% of Our Clients Take SEO Services!",
+          "SEO Services",
+          "SEO Writing",
+          "Blogger Backlink",
+          "Online-Publisher Backlink",
+          "SEO Services",
+          "SEO Writing",
+          "Blogger Backlink",
+          "Online-Publisher Backlink",
+          "Widely Available in These Countries",
+          "Need help?"
+        ],
+        "h4": [],
+        "h5": [],
+        "h6": []
+      },
+      "links": {
+        "totalUnique": 192,
+        "internalCount": 139,
+        "externalCount": 53,
+        "internal": [
+          {
+            "href": "https://cmlabs.co/en-id",
+            "text": "",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/pricing/seo-services",
+            "text": "Get Started",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/pricing/aso",
+            "text": "Get Started",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/pricing/writing-services",
+            "text": "WRITING SERVICES",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/pricing/content-writing",
+            "text": "Content Writing",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/pricing/seo-writing",
+            "text": "SEO Writing\n                                                                                        ",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/pricing/expert-writing",
+            "text": "Expert Writing\n                                                                                     ",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/pricing/article-press-release",
+            "text": "Company Press Release",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/pricing/copywriting",
+            "text": "Website Copywriting",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/pricing/social-media-copywriting",
+            "text": "Social Media Copywriting",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/pricing/media-buying",
+            "text": "DIGITAL MEDIA BUYING",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/pricing/backlink-media-nasional",
+            "text": "Online Publisher Backlink\n                                                        \n                 ",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/pricing/backlink",
+            "text": "Blogger Backlink",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/pricing/advertorial",
+            "text": "PR & Advertorial\n                                                        \n                          ",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/pricing/press-release",
+            "text": "Press Release",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/case-studies",
+            "text": "Explore our case studies",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/traffic-calculator",
+            "text": "Project Now",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/partnership",
+            "text": "Apply for cmlabs contributor here!",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/blog",
+            "text": "See all blog",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/blog/googles-perspective-on-seo-for-ai",
+            "text": "",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/author/Risca",
+            "text": "Risca Fadillah",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/blog/example-of-customer-loyalty-programs",
+            "text": "",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/blog/marketing-qualified-leads",
+            "text": "",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/blog/seo-trends-in-2026",
+            "text": "",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/seo-terms",
+            "text": "See all SEO terms",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/seo-terms/barnacle-seo",
+            "text": "Barnacle SEO",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/seo-terms/parasite-seo",
+            "text": "Parasite SEO",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/seo-terms/short-tail-keywords",
+            "text": "Short-Tail Keyword:",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/seo-terms/flesch-reading-ease",
+            "text": "Flesch Reading Ease",
+            "rel": ""
+          },
+          {
+            "href": "https://cmlabs.co/en-id/seo-terms/link-exchange",
+            "text": "Link Exchange",
+            "rel": ""
+          }
+        ],
+        "external": [
+          {
+            "href": "https://visuwisu.co/",
+            "text": "VISUWISU\n                            CREATIVE AS-A-SERVICE",
+            "rel": "noopener nofollow"
+          },
+          {
+            "href": "https://sequence.day/",
+            "text": "SEQUENCE\n                            TECHNOLOGY AS SOLUTION",
+            "rel": "noopener nofollow"
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/pagespeed-test",
+            "text": "Page Speed Test",
+            "rel": ""
+          },
+          {
+            "href": "https://chromewebstore.google.com/detail/pagespeed-test-cmlabs-seo/nobbcbccegiignfcapabdeegmaehhifo",
+            "text": "",
+            "rel": "noopener noreferrer nofollow"
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/sitemap-generator",
+            "text": "sitemap.xml Generator",
+            "rel": ""
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/link-analyzer",
+            "text": "Internal External Links Analyzer",
+            "rel": ""
+          },
+          {
+            "href": "https://chromewebstore.google.com/detail/link-analyzer-cmlabs-seo/fllajeihhfpfpebnbkplefdofjpdkoim",
+            "text": "",
+            "rel": "noopener noreferrer nofollow"
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/robotstxt-generator",
+            "text": "robots.txt Generator",
+            "rel": ""
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/redirect-checker",
+            "text": "Redirect Chain Checker",
+            "rel": ""
+          },
+          {
+            "href": "https://chromewebstore.google.com/detail/redirect-chain-checker-cm/idopchcomjihlocdhibhmmlomjkejjbg",
+            "text": "",
+            "rel": "noopener noreferrer nofollow"
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/mobile-friendly-test",
+            "text": "Mobile Friendly Test",
+            "rel": ""
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/hreflang-checker",
+            "text": "Hreflang Checker",
+            "rel": ""
+          },
+          {
+            "href": "https://chromewebstore.google.com/detail/hreflang-checker-cmlabs-s/bbiejobgmmjcjbnbabamojimombaoiij",
+            "text": "",
+            "rel": "noopener noreferrer nofollow"
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/ping-tool",
+            "text": "Ping Tool",
+            "rel": ""
+          },
+          {
+            "href": "https://chromewebstore.google.com/detail/ping-checker-cmlabs-seo-t/lepccdjicogieagnblakpemnhcghhlob",
+            "text": "",
+            "rel": "noopener noreferrer nofollow"
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/technology-lookup",
+            "text": "Technology Lookup",
+            "rel": ""
+          },
+          {
+            "href": "https://chromewebstore.google.com/detail/technology-lookup-cmlabs/hhknkhcgnkdkkafiaicdfpiplbigodmj",
+            "text": "",
+            "rel": "noopener noreferrer nofollow"
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/http-header-checker",
+            "text": "HTTP Header Checker",
+            "rel": ""
+          },
+          {
+            "href": "https://chromewebstore.google.com/detail/http-header-checker-cmlab/anheghnibajoikjegiciidlmnnffecha",
+            "text": "",
+            "rel": "noopener noreferrer nofollow"
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/ssl-checker",
+            "text": "SSL Checker",
+            "rel": ""
+          },
+          {
+            "href": "https://chromewebstore.google.com/detail/ssl-checker-cmlabs-seo-to/cadoggliajpmopeepmlamhefgkobljfl",
+            "text": "",
+            "rel": "noopener noreferrer nofollow"
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/serp-simulator",
+            "text": "SERP Simulator",
+            "rel": ""
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/keyword-permutation",
+            "text": "Keyword Permutation Tool",
+            "rel": ""
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/meta-generator",
+            "text": "Meta Generator",
+            "rel": ""
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/json-ld-schema-generator",
+            "text": "JSON-LD Generator",
+            "rel": ""
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/robotstxt-checker",
+            "text": "robots.txt Checker",
+            "rel": ""
+          },
+          {
+            "href": "https://chromewebstore.google.com/detail/robotstxt-checker-cmlabs/boiflndbjkenhmlbgbdnfebpooigmnkc",
+            "text": "",
+            "rel": "noopener noreferrer nofollow"
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/word-counter",
+            "text": "Word Counter",
+            "rel": ""
+          },
+          {
+            "href": "https://tools.cmlabs.co/en/page-title-meta-description-checker",
+            "text": "Title & Meta-Desc Checker",
+            "rel": ""
+          },
+          {
+            "href": "https://chromewebstore.google.com/detail/title-meta-description-ch/bhncaplgjfhllfadbkeigmfnpilkmbgh",
+            "text": "",
+            "rel": "noopener noreferrer nofollow"
+          }
+        ],
+        "social": [
+          "https://yandex.com/legal/privacy/",
+          "https://www.linkedin.com/company/cmlabs/",
+          "https://twitter.com/cmlabsco",
+          "https://id.pinterest.com/cmlabsco/",
+          "https://www.youtube.com/channel/UCnRPcyr0HIwN2HNGx35VRvA",
+          "https://www.instagram.com/cmlabsco/",
+          "https://www.tiktok.com/@cmlabs"
+        ]
+      },
+      "images": {
+        "total": 50,
+        "withoutAlt": 35,
+        "list": [
+          {
+            "src": "https://s3-cdn.cmlabs.co/assets/cmlabs-logo-very-new.webp",
+            "alt": "cmlabs logo",
+            "width": 4230,
+            "height": 1081,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs-co.s3.ap-southeast-1.amazonaws.com/email/new-logo-default.png",
+            "alt": "cmlabs logo",
+            "width": null,
+            "height": 40,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/header/services.webp",
+            "alt": "SEO Services icon",
+            "width": 128,
+            "height": 128,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/header/services.webp",
+            "alt": "SEO Services icon",
+            "width": 128,
+            "height": 128,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/header/writing.webp",
+            "alt": "Content writing icon",
+            "width": 128,
+            "height": 128,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/header/mediabuying.webp",
+            "alt": "Content marketing icon",
+            "width": 128,
+            "height": 128,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/header/writing.webp",
+            "alt": "Content writing icon",
+            "width": 128,
+            "height": 128,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/icon/data-logo-1.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/icon/data-logo-2.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/icon/data-logo-3.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/icon/data-logo-4.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/icon/data-logo-5.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/icon/data-logo-6.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/icon/data-logo-7.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/header/logo-vw.svg",
+            "alt": "Content writing icon",
+            "width": 32,
+            "height": 32,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/header/logo-seq.svg",
+            "alt": "Content writing icon",
+            "width": 32,
+            "height": 32,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/ci-4.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/nuxt.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/wordpress.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/laravel.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/shopify.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/woocommerce.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/go.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/next.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/mongodb.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/postgresql.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-pegadaian.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-aqua.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-gnomon.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-cmlabs.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-tempo.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-rfi.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-hrnet.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-vw.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-storylabs.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/header/logo-seq.svg",
+            "alt": "Content writing icon",
+            "width": 32,
+            "height": 32,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-siloam.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-ocbc.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-pegadaian.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-aqua.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-mitra10.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-tempo.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-cmlabs.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-enesis.webp",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://cmlabs.co/assets/images/beyond-seo/logo-gnomon.svg",
+            "alt": "",
+            "width": 82,
+            "height": 41,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://s3-cdn.cmlabs.co/blog/2026/01/05/good-seo-is-good-aio-googles-danny-sullivan-john-muellers-perspective-on-seo-for-ai-757156.png",
+            "alt": "undefined",
+            "width": null,
+            "height": null,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://s3-cdn.cmlabs.co/avatar/risca-930618.JPG",
+            "alt": "Name",
+            "width": null,
+            "height": null,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://s3-cdn.cmlabs.co/blog/2025/12/30/example-of-customer-loyalty-programs-to-attract-repeat-orders-132877.jpg",
+            "alt": "undefined",
+            "width": null,
+            "height": null,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://s3-cdn.cmlabs.co/avatar/risca-930618.JPG",
+            "alt": "Name",
+            "width": null,
+            "height": null,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://s3-cdn.cmlabs.co/blog/2025/12/30/marketing-qualified-leads-characteristics-how-to-get-them-592835.jpg",
+            "alt": "undefined",
+            "width": null,
+            "height": null,
+            "loading": "lazy"
+          }
+        ]
+      },
+      "content": {
+        "wordCount": 1018,
+        "paragraphCount": 273,
+        "tableCount": 0,
+        "forms": [
+          {
+            "id": "analyze-form",
+            "action": "https://cmlabs.co/en-id",
+            "method": "get",
+            "inputs": 1
+          },
+          {
+            "id": "sendEmailForm",
+            "action": "https://cmlabs.co/en-id",
+            "method": "get",
+            "inputs": 3
+          }
+        ]
+      },
+      "assets": {
+        "scripts": 29,
+        "inlineScripts": 34,
+        "stylesheets": 4,
+        "inlineStyles": 3,
+        "totalDOMNodes": 13175
+      },
+      "hreflang": [
+        {
+          "lang": "en",
+          "href": "https://cmlabs.co/en"
+        },
+        {
+          "lang": "en-id",
+          "href": "https://cmlabs.co/en-id"
+        },
+        {
+          "lang": "id-id",
+          "href": "https://cmlabs.co/id-id"
+        },
+        {
+          "lang": "en-my",
+          "href": "https://cmlabs.co/en-my"
+        },
+        {
+          "lang": "en-sg",
+          "href": "https://cmlabs.co/en-sg"
+        },
+        {
+          "lang": "en-ph",
+          "href": "https://cmlabs.co/en-ph"
+        },
+        {
+          "lang": "en-vn",
+          "href": "https://cmlabs.co/en-vn"
+        },
+        {
+          "lang": "en-th",
+          "href": "https://cmlabs.co/en-th"
+        },
+        {
+          "lang": "en-au",
+          "href": "https://cmlabs.co/en-au"
+        },
+        {
+          "lang": "en-us",
+          "href": "https://cmlabs.co/en-us"
+        },
+        {
+          "lang": "en-gb",
+          "href": "https://cmlabs.co/en-gb"
+        },
+        {
+          "lang": "en-kz",
+          "href": "https://cmlabs.co/en-kz"
+        },
+        {
+          "lang": "en-qa",
+          "href": "https://cmlabs.co/en-qa"
+        },
+        {
+          "lang": "en-sa",
+          "href": "https://cmlabs.co/en-sa"
+        },
+        {
+          "lang": "en-il",
+          "href": "https://cmlabs.co/en-il"
+        },
+        {
+          "lang": "en-ae",
+          "href": "https://cmlabs.co/en-ae"
+        },
+        {
+          "lang": "en-nl",
+          "href": "https://cmlabs.co/en-nl"
+        },
+        {
+          "lang": "en-de",
+          "href": "https://cmlabs.co/en-de"
+        }
+      ]
+    },
+    "files": {
+      "html": "cmlabs.html",
+      "screenshot": "cmlabs.png"
     },
     "status": "success",
     "error": null,
-    "durationMs": 12621
+    "durationMs": 10615
   },
   {
     "name": "sequence",
     "url": "https://sequence.day",
+    "crawledAt": "2026-04-24T12:19:28.130Z",
     "detectedType": "ssr",
-    "htmlFile": "sequence.html",
-    "screenshotFile": "sequence.png",
-    "metadata": {
-      "title": "Comprehensive Digital Solutions for Your Business | Sequence",
-      "h1": [
-        "Tech Solutions to Elevate Your Business"
-      ],
-      "description": "Get customized, high-quality technology solutions supported by a team of experts. Digital transformation of your business with Sequence.",
-      "linkCount": 47,
-      "hasManifest": false
+    "techStack": [
+      "Service Worker"
+    ],
+    "data": {
+      "seo": {
+        "title": "Comprehensive Digital Solutions for Your Business | Sequence",
+        "metaDescription": "Get customized, high-quality technology solutions supported by a team of experts. Digital transformation of your business with Sequence.",
+        "keywords": "",
+        "robots": "index, follow",
+        "canonical": "https://www.sequence.day",
+        "charset": "UTF-8",
+        "lang": "en",
+        "viewport": "width=device-width, initial-scale=1",
+        "themeColor": ""
+      },
+      "openGraph": {
+        "title": "Comprehensive Digital Solutions for Your Business | Sequence",
+        "description": "Get customized, high-quality technology solutions supported by a team of experts. Digital transformation of your business with Sequence.",
+        "image": "https://www.sequence.day/assets/sequence-main-banner.png"
+      },
+      "twitterCard": {
+        "card": "summary_large_image",
+        "title": "Comprehensive Digital Solutions for Your Business | Sequence",
+        "description": "Get customized, high-quality technology solutions supported by a team of experts. Digital transformation of your business with Sequence.",
+        "image": "https://www.sequence.day/assets/sequence-main-banner.png"
+      },
+      "jsonLd": [],
+      "headings": {
+        "h1": [
+          "Tech Solutions to Elevate Your Business"
+        ],
+        "h2": [
+          "Elevate Your Business by Leveraging Our Solutions and Products",
+          "Sequence Tech Solutions",
+          "Sequence Products & Tools",
+          "Get Offers from Our Ecosystem"
+        ],
+        "h3": [
+          "Solutions",
+          "Products",
+          "All-in-One Solutions",
+          "End to End Products Expertise",
+          "SEO Assistant",
+          "Web App Development",
+          "Website Development",
+          "Mobile App Development",
+          "Landing Page Development",
+          "UI/UX Design",
+          "Desktop App Development",
+          "CMS Development",
+          "SEO Project Management",
+          "Keyword Rank Tracker",
+          "Competitive Landscape",
+          "Keyword Discovery",
+          "Site Audit",
+          "Search Stats Analytics"
+        ],
+        "h4": [],
+        "h5": [],
+        "h6": []
+      },
+      "links": {
+        "totalUnique": 37,
+        "internalCount": 0,
+        "externalCount": 37,
+        "internal": [],
+        "external": [
+          {
+            "href": "https://www.sequence.day/",
+            "text": "",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/blogs",
+            "text": "Blogs",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/products/stat/pricing",
+            "text": "Pricing",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/contact-us",
+            "text": "Contact Us",
+            "rel": ""
+          },
+          {
+            "href": "https://app.sequence.day/auth/login",
+            "text": "Login",
+            "rel": ""
+          },
+          {
+            "href": "https://app.sequence.day/",
+            "text": "Start Now",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/solutions/software-development/web-app-development",
+            "text": "Learn More",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/solutions/software-development/website-development",
+            "text": "Learn More",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/solutions/software-development/mobile-development",
+            "text": "Learn More",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/solutions/software-development/landing-page-development",
+            "text": "Learn More",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/solutions/software-development/uiux-design",
+            "text": "Learn More",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/solutions/software-development/desktop-development",
+            "text": "Learn More",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/solutions/software-development/cms-development",
+            "text": "Learn More",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/products/stat/seo-project",
+            "text": "Learn More",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/products/stat/keyword-rank-tracker",
+            "text": "Learn More",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/products/stat/competitive-landscape",
+            "text": "Learn More",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/products/stat/keyword-discovery",
+            "text": "Learn More",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/products/stat/site-audit",
+            "text": "Learn More",
+            "rel": ""
+          },
+          {
+            "href": "https://www.sequence.day/products/stat/search-stats",
+            "text": "Learn More",
+            "rel": ""
+          },
+          {
+            "href": "mailto:support@sequence.day",
+            "text": "support@sequence.day",
+            "rel": ""
+          },
+          {
+            "href": "https://twitter.com/sequencestats",
+            "text": "",
+            "rel": "noopener noreferrer nofollow"
+          },
+          {
+            "href": "https://id.linkedin.com/company/sequence-stats",
+            "text": "",
+            "rel": "noopener noreferrer nofollow"
+          },
+          {
+            "href": "https://instagram.com/sequence.stats/",
+            "text": "",
+            "rel": "noopener noreferrer nofollow"
+          },
+          {
+            "href": "https://www.sequence.day/solutions/software-development",
+            "text": "Software Development",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "href": "https://www.sequence.day/solutions/technical-consultancies",
+            "text": "Technical Consultancies",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "href": "https://www.sequence.day/solutions/quality-control-and-maintenance",
+            "text": "Quality Control",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "href": "https://www.sequence.day/products/stat",
+            "text": "STAT by Sequence",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "href": "https://tools.sequence.day/keyword-research",
+            "text": "Keyword Research",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "href": "https://tools.sequence.day/most-popular-indonesia-online-publisher",
+            "text": "Most Popular Indonesia Online Publisher",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "href": "https://tools.sequence.day/people-and-brand-mention",
+            "text": "Person & Brand Mention on Online Publisher",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "social": [
+          "https://twitter.com/sequencestats",
+          "https://id.linkedin.com/company/sequence-stats",
+          "https://instagram.com/sequence.stats/"
+        ]
+      },
+      "images": {
+        "total": 50,
+        "withoutAlt": 0,
+        "list": [
+          {
+            "src": "https://www.sequence.day/_next/image?url=%2Ftext-sequence.webp&w=3840&q=75",
+            "alt": "Sequence horizontal",
+            "width": 880,
+            "height": 160,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=%2Ftext-sequence.webp&w=3840&q=75",
+            "alt": "Sequence horizontal",
+            "width": 880,
+            "height": 160,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F001logo-OCBCBank.webp&w=256&q=75",
+            "alt": "Logo OCBCBank",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F002logo-RuangMenyala.webp&w=256&q=75",
+            "alt": "Logo RuangMenyala",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F003logo-Siloam.webp&w=256&q=75",
+            "alt": "Logo Siloam",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F004logo-Aqua.webp&w=256&q=75",
+            "alt": "Logo Aqua",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F005logo-Enesis.webp&w=256&q=75",
+            "alt": "Logo Enesis",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F005logo-cmlabs.webp&w=256&q=75",
+            "alt": "Logo cmlabs",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F006logo-Pegadaian.webp&w=256&q=75",
+            "alt": "Logo Pegadaian",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F007logo-Mitra10.webp&w=256&q=75",
+            "alt": "Logo Mitra10",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F008logo-Gnomon.webp&w=256&q=75",
+            "alt": "Logo Gnomon",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F009logo-DepositoBPR.webp&w=256&q=75",
+            "alt": "Logo DepositoBPR",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F009logo-Fastpay.webp&w=256&q=75",
+            "alt": "Logo Fastpay",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F010logo-Asani.webp&w=256&q=75",
+            "alt": "Logo Asani",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F011logo-Populix.webp&w=256&q=75",
+            "alt": "Logo Populix",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F012logo-ruangmom.webp&w=256&q=75",
+            "alt": "Logo ruangmom",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F013logo-Jagoan.webp&w=256&q=75",
+            "alt": "Logo Jagoan",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F014logo-Damessa.webp&w=256&q=75",
+            "alt": "Logo Damessa",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F015logo-Runchise.webp&w=256&q=75",
+            "alt": "Logo Runchise",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F016logo-Onelabs.webp&w=256&q=75",
+            "alt": "Logo Onelabs",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F017logo-BITOCTO.webp&w=256&q=75",
+            "alt": "Logo BITOCTO",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F018ogo-clockster.webp&w=256&q=75",
+            "alt": "Logo clockster",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F019logo-crewdible.webp&w=256&q=75",
+            "alt": "Logo crewdible",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F020logo-Nimbus9.webp&w=256&q=75",
+            "alt": "Logo Nimbus9",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F021logo-Jagat.webp&w=256&q=75",
+            "alt": "Logo Jagat",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F022logo-Liveaman.webp&w=256&q=75",
+            "alt": "Logo Liveaman",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F023logo-INDOCAREB2B.webp&w=256&q=75",
+            "alt": "Logo INDOCAREB2B",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F025logo-Clean%26Tidy.webp&w=256&q=75",
+            "alt": "Logo Clean&Tidy",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F027logo-Wira.webp&w=256&q=75",
+            "alt": "Logo Wira",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F028logo-Prospeku.webp&w=256&q=75",
+            "alt": "Logo Prospeku",
+            "width": 93,
+            "height": 48,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F001logo-OCBCBank.webp&w=256&q=75",
+            "alt": "Logo OCBCBank",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F002logo-RuangMenyala.webp&w=256&q=75",
+            "alt": "Logo RuangMenyala",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F003logo-Siloam.webp&w=256&q=75",
+            "alt": "Logo Siloam",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F004logo-Aqua.webp&w=256&q=75",
+            "alt": "Logo Aqua",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F005logo-Enesis.webp&w=256&q=75",
+            "alt": "Logo Enesis",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F005logo-cmlabs.webp&w=256&q=75",
+            "alt": "Logo cmlabs",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F006logo-Pegadaian.webp&w=256&q=75",
+            "alt": "Logo Pegadaian",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F007logo-Mitra10.webp&w=256&q=75",
+            "alt": "Logo Mitra10",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F008logo-Gnomon.webp&w=256&q=75",
+            "alt": "Logo Gnomon",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F009logo-DepositoBPR.webp&w=256&q=75",
+            "alt": "Logo DepositoBPR",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F009logo-Fastpay.webp&w=256&q=75",
+            "alt": "Logo Fastpay",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F010logo-Asani.webp&w=256&q=75",
+            "alt": "Logo Asani",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F011logo-Populix.webp&w=256&q=75",
+            "alt": "Logo Populix",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F012logo-ruangmom.webp&w=256&q=75",
+            "alt": "Logo ruangmom",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F013logo-Jagoan.webp&w=256&q=75",
+            "alt": "Logo Jagoan",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F014logo-Damessa.webp&w=256&q=75",
+            "alt": "Logo Damessa",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F015logo-Runchise.webp&w=256&q=75",
+            "alt": "Logo Runchise",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F016logo-Onelabs.webp&w=256&q=75",
+            "alt": "Logo Onelabs",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F017logo-BITOCTO.webp&w=256&q=75",
+            "alt": "Logo BITOCTO",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://www.sequence.day/_next/image?url=https%3A%2F%2Fapi.sequence.day%2F_upl%2Flogo%2F018ogo-clockster.webp&w=256&q=75",
+            "alt": "Logo clockster",
+            "width": 128,
+            "height": 65,
+            "loading": "lazy"
+          }
+        ]
+      },
+      "content": {
+        "wordCount": 690,
+        "paragraphCount": 27,
+        "tableCount": 0,
+        "forms": []
+      },
+      "assets": {
+        "scripts": 26,
+        "inlineScripts": 16,
+        "stylesheets": 3,
+        "inlineStyles": 1,
+        "totalDOMNodes": 419
+      },
+      "hreflang": []
+    },
+    "files": {
+      "html": "sequence.html",
+      "screenshot": "sequence.png"
     },
     "status": "success",
     "error": null,
-    "durationMs": 9923
+    "durationMs": 6609
   },
   {
-    "name": "react_docs",
-    "url": "https://react.dev",
+    "name": "github",
+    "url": "https://github.com",
+    "crawledAt": "2026-04-24T12:19:34.723Z",
     "detectedType": "pwa",
-    "htmlFile": "react_docs.html",
-    "screenshotFile": "react_docs.png",
-    "metadata": {
-      "title": "React",
-      "h1": [
-        "React"
-      ],
-      "description": "React is the library for web and native user interfaces. Build user interfaces out of individual pieces called components written in JavaScript. React is designed to let you seamlessly combine components written by independent people, teams, and organizations.",
-      "linkCount": 106,
-      "hasManifest": true
+    "techStack": [
+      "Shopify",
+      "Service Worker",
+      "Web App Manifest"
+    ],
+    "data": {
+      "seo": {
+        "title": "GitHub · Change is constant. GitHub keeps you ahead. · GitHub",
+        "metaDescription": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity.",
+        "keywords": "",
+        "robots": "",
+        "canonical": "https://github.com",
+        "charset": "UTF-8",
+        "lang": "en",
+        "viewport": "width=device-width",
+        "themeColor": "#1e2327"
+      },
+      "openGraph": {
+        "image": "https://images.ctfassets.net/8aevphvgewt8/4pe4eOtUJ0ARpZRE4fNekf/f52b1f9c52f059a33170229883731ed0/GH-Homepage-Universe-img.png",
+        "image:alt": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity.",
+        "site_name": "GitHub",
+        "type": "object",
+        "title": "GitHub · Change is constant. GitHub keeps you ahead.",
+        "url": "https://github.com/",
+        "description": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity."
+      },
+      "twitterCard": {
+        "image": "https://images.ctfassets.net/8aevphvgewt8/4pe4eOtUJ0ARpZRE4fNekf/f52b1f9c52f059a33170229883731ed0/GH-Homepage-Universe-img.png",
+        "site": "@github",
+        "card": "summary_large_image",
+        "title": "GitHub · Change is constant. GitHub keeps you ahead.",
+        "description": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity."
+      },
+      "jsonLd": [],
+      "headings": {
+        "h1": [
+          "Search code, repositories, users, issues, pull requests...",
+          "Provide feedback",
+          "Saved searches",
+          "The future of building happens together"
+        ],
+        "h2": [
+          "Navigation Menu",
+          "Use saved searches to filter your results more quickly",
+          "GitHub features",
+          "GITHUB CUSTOMERS",
+          "Accelerate your entire workflow",
+          "Built-in application security where found means fixed",
+          "Work together, achieve more",
+          "From startups to enterprises, GitHub scales with teams of any size in any industry.",
+          "Millions of developers and businesses call GitHub home",
+          "Footnotes",
+          "Site-wide Links"
+        ],
+        "h3": [
+          "Explore",
+          "Your AI partner everywhere. Copilot is ready to work with you at each step of the software development lifecycle.",
+          "Automate your path to production",
+          "Code instantly from anywhere",
+          "Keep momentum on the go",
+          "Shape your toolchain",
+          "Apply fixes in seconds. Spend less time debugging and more time building features with Copilot Autofix.",
+          "Plan with clarity. Organize everything from high-level roadmaps to everyday tasks.",
+          "Keep track of your tasks",
+          "Share ideas and ask questions",
+          "Review code changes together",
+          "Fund open source projects",
+          "Subscribe to our developer newsletter",
+          "Platform",
+          "Ecosystem",
+          "Support",
+          "Company"
+        ],
+        "h4": [],
+        "h5": [],
+        "h6": []
+      },
+      "links": {
+        "totalUnique": 112,
+        "internalCount": 81,
+        "externalCount": 31,
+        "internal": [
+          {
+            "href": "https://github.com/#start-of-content",
+            "text": "Skip to content",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/",
+            "text": "",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/login",
+            "text": "Sign in",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/features/copilot",
+            "text": "GitHub CopilotWrite better code with AI",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/features/spark",
+            "text": "GitHub SparkBuild and deploy intelligent apps",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/features/models",
+            "text": "GitHub ModelsManage and compare prompts",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/mcp",
+            "text": "MCP RegistryNewIntegrate external tools",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/features/actions",
+            "text": "ActionsAutomate any workflow",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/features/codespaces",
+            "text": "CodespacesInstant dev environments",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/features/issues",
+            "text": "IssuesPlan and track work",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/features/code-review",
+            "text": "Code ReviewManage code changes",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/security/advanced-security",
+            "text": "GitHub Advanced SecurityFind and fix vulnerabilities",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/security/advanced-security/code-security",
+            "text": "Code securitySecure your code as you build",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/security/advanced-security/secret-protection",
+            "text": "Secret protectionStop leaks before they start",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/why-github",
+            "text": "Why GitHub",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/marketplace",
+            "text": "Marketplace",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/features",
+            "text": "View all features",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/enterprise",
+            "text": "Enterprises",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/team",
+            "text": "Small and medium teams",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/enterprise/startups",
+            "text": "Startups",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/solutions/industry/nonprofits",
+            "text": "Nonprofits",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/solutions/use-case/app-modernization",
+            "text": "App Modernization",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/solutions/use-case/devsecops",
+            "text": "DevSecOps",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/solutions/use-case/devops",
+            "text": "DevOps",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/solutions/use-case/ci-cd",
+            "text": "CI/CD",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/solutions/use-case",
+            "text": "View all use cases",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/solutions/industry/healthcare",
+            "text": "Healthcare",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/solutions/industry/financial-services",
+            "text": "Financial services",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/solutions/industry/manufacturing",
+            "text": "Manufacturing",
+            "rel": ""
+          },
+          {
+            "href": "https://github.com/solutions/industry/government",
+            "text": "Government",
+            "rel": ""
+          }
+        ],
+        "external": [
+          {
+            "href": "https://docs.github.com/",
+            "text": "Documentation",
+            "rel": "noreferrer"
+          },
+          {
+            "href": "https://github.blog/",
+            "text": "Blog",
+            "rel": "noreferrer"
+          },
+          {
+            "href": "https://github.blog/changelog",
+            "text": "Changelog",
+            "rel": "noreferrer"
+          },
+          {
+            "href": "https://skills.github.com/",
+            "text": "GitHub Skills",
+            "rel": "noreferrer"
+          },
+          {
+            "href": "https://support.github.com/",
+            "text": "Customer support",
+            "rel": "noreferrer"
+          },
+          {
+            "href": "https://securitylab.github.com/",
+            "text": "Security Lab",
+            "rel": "noreferrer"
+          },
+          {
+            "href": "https://maintainers.github.com/",
+            "text": "Maintainer Community",
+            "rel": "noreferrer"
+          },
+          {
+            "href": "https://stars.github.com/",
+            "text": "GitHub Stars",
+            "rel": "noreferrer"
+          },
+          {
+            "href": "https://archiveprogram.github.com/",
+            "text": "Archive Program",
+            "rel": "noreferrer"
+          },
+          {
+            "href": "https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax",
+            "text": "Search syntax tips",
+            "rel": ""
+          },
+          {
+            "href": "https://www.gartner.com/reprints/?id=1-2LVTG7RP&ct=250915&st=sb",
+            "text": "Read industry report",
+            "rel": ""
+          },
+          {
+            "href": "https://resources.github.com/",
+            "text": "Resources",
+            "rel": ""
+          },
+          {
+            "href": "https://docs.github.com/get-started/exploring-integrations/about-building-integrations",
+            "text": "Developer API",
+            "rel": ""
+          },
+          {
+            "href": "https://partner.github.com/",
+            "text": "Partners",
+            "rel": ""
+          },
+          {
+            "href": "https://cli.github.com/",
+            "text": "GitHub CLI",
+            "rel": ""
+          },
+          {
+            "href": "https://desktop.github.com/",
+            "text": "GitHub Desktop",
+            "rel": ""
+          },
+          {
+            "href": "https://github.community/",
+            "text": "Community Forum",
+            "rel": ""
+          },
+          {
+            "href": "https://services.github.com/",
+            "text": "Professional Services",
+            "rel": ""
+          },
+          {
+            "href": "https://www.githubstatus.com/",
+            "text": "Status",
+            "rel": ""
+          },
+          {
+            "href": "https://support.github.com/?tags=dotcom-footer",
+            "text": "Contact GitHub",
+            "rel": ""
+          },
+          {
+            "href": "https://github.careers/",
+            "text": "Careers",
+            "rel": ""
+          },
+          {
+            "href": "https://socialimpact.github.com/",
+            "text": "Social Impact",
+            "rel": ""
+          },
+          {
+            "href": "https://shop.github.com/",
+            "text": "Shop",
+            "rel": ""
+          },
+          {
+            "href": "https://docs.github.com/site-policy/github-terms/github-terms-of-service",
+            "text": "Terms",
+            "rel": ""
+          },
+          {
+            "href": "https://docs.github.com/site-policy/privacy-policies/github-privacy-statement",
+            "text": "Privacy",
+            "rel": ""
+          },
+          {
+            "href": "https://www.linkedin.com/company/github",
+            "text": "GitHub on LinkedIn",
+            "rel": ""
+          },
+          {
+            "href": "https://www.instagram.com/github",
+            "text": "GitHub on Instagram",
+            "rel": ""
+          },
+          {
+            "href": "https://www.youtube.com/github",
+            "text": "GitHub on YouTube",
+            "rel": ""
+          },
+          {
+            "href": "https://x.com/github",
+            "text": "GitHub on X",
+            "rel": ""
+          },
+          {
+            "href": "https://www.tiktok.com/@github",
+            "text": "GitHub on TikTok",
+            "rel": ""
+          }
+        ],
+        "social": [
+          "https://docs.github.com/",
+          "https://skills.github.com/",
+          "https://support.github.com/",
+          "https://securitylab.github.com/",
+          "https://maintainers.github.com/",
+          "https://stars.github.com/",
+          "https://archiveprogram.github.com/",
+          "https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax",
+          "https://resources.github.com/",
+          "https://docs.github.com/get-started/exploring-integrations/about-building-integrations",
+          "https://partner.github.com/",
+          "https://cli.github.com/",
+          "https://desktop.github.com/",
+          "https://github.community/",
+          "https://services.github.com/",
+          "https://support.github.com/?tags=dotcom-footer",
+          "https://socialimpact.github.com/",
+          "https://shop.github.com/",
+          "https://docs.github.com/site-policy/github-terms/github-terms-of-service",
+          "https://docs.github.com/site-policy/privacy-policies/github-privacy-statement",
+          "https://www.linkedin.com/company/github",
+          "https://www.instagram.com/github",
+          "https://www.youtube.com/github",
+          "https://x.com/github",
+          "https://www.tiktok.com/@github"
+        ]
+      },
+      "images": {
+        "total": 24,
+        "withoutAlt": 17,
+        "list": [
+          {
+            "src": "https://github.githubassets.com/assets/particles-170bd1fd231f4669.png",
+            "alt": "",
+            "width": 1075,
+            "height": 1307,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/g1XhuDG7foMyNWIEIpGJj/b40a790b854d0803704deb7905b1bd82/logo-duolingo-14477f9e54a6.svg",
+            "alt": "Duolingo",
+            "width": 136,
+            "height": 32,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/6Qr8Snm4JceoMFRJhapgFa/802ded1d2c486a9d0a4c073d9f8f38f4/logo-gartner-aa8c2e452b64.svg",
+            "alt": "Gartner",
+            "width": 100,
+            "height": 23,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/1Dt1ncaR6ZM4dQvknFzfBI/e5c2092be5bd53881622eced4fd37564/accordion-1-ce487d44c0bf.webp",
+            "alt": "",
+            "width": 1600,
+            "height": 1394,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/1uXZYDy7dMcH9QwxuAU06F/1cb167cc60d725b8cf7089faf9a4ed06/accordion-2-730955545f07.webp",
+            "alt": "",
+            "width": 1600,
+            "height": 1394,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/3xzVZaJhqo3B62R8NeHjX2/e37c81e4f26e9dac2aff1f23a0243087/accordion-3-52ca331d22ea.webp",
+            "alt": "",
+            "width": 1600,
+            "height": 1394,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/3cgNgdKFqflI27vyDh4Gpa/c459dc8690133e7663b8db2626cf2045/accordion-4-a26744b70ff7.webp",
+            "alt": "",
+            "width": 1600,
+            "height": 1394,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://github.githubassets.com/assets/particles-170bd1fd231f4669.png",
+            "alt": "",
+            "width": 1075,
+            "height": 1307,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/5mzhSO4avmXBwkFsMzgXkW/91991e6258f14f54d23840b6c13c3013/hero-64ecd484397f.webp",
+            "alt": "Copilot Autofix identifies vulnerable code and provides an explanation, together with a secure code suggestion to remediate the vulnerability.",
+            "width": 558,
+            "height": 375,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/6WnLu9nlnemjCltZkd8lCi/b18034be25552e118a36f6617e1f84df/pillar-1-dd667a921f55.webp",
+            "alt": "A security campaign screen displays the campaign’s progress bar with 97% completed of 701 alerts. A total of 23 alerts are left with 13 in progress, and the campaign started 20 days ago. The status below shows that there are 7 days left in the campaign with a due date of November 15, 2024.",
+            "width": null,
+            "height": null,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/1o2Eid4RQteCr6iZ7wVauW/3c04a760442c81036d98e70c0c986a8b/pillar-2-ff69e872920a.webp",
+            "alt": "List of dependencies defined in a requirements .txt file.",
+            "width": null,
+            "height": null,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/3WaMDk5JuZzhaKfpRgibKz/c179c5841373ec1fd37c839bdb24a7b4/pillar-3-0a063e2daae2.webp",
+            "alt": "GitHub push protection confirms and displays an active secret, and blocks the push.",
+            "width": null,
+            "height": null,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://github.githubassets.com/assets/particles-170bd1fd231f4669.png",
+            "alt": "",
+            "width": 1075,
+            "height": 1307,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/3ip0mnsbUMonRTsbnnIkOh/a940b7a975a801c8829c113d9799873d/hero-961322485af6.webp",
+            "alt": "A project management dashboard showing tasks for the ‘OctoArcade Invaders’ project, with tasks grouped under project phase categories like ‘Prototype,’ ‘Beta,’ and ‘Launch’ in a table layout. One of the columns displays sub-issue progress bars with percentages for each issue.",
+            "width": 1070,
+            "height": 603,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/5suLHnkyPm3laA8qENQmMZ/6b267a9e449ae94968dd85c8f96fb64e/accordion-1-38ad6b6d1b20.webp",
+            "alt": "",
+            "width": 639,
+            "height": 558,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/20DkYnWbPsbb8mdDnIs32f/a43850b7e0e8e45ec87761d1ba91e19b/accordion-2-c0a62cfc31a1.webp",
+            "alt": "",
+            "width": 639,
+            "height": 558,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/39mo3IRGhK995HzuwZANhY/cabfd393551e0d2aae92bc105121ca9c/accordion-3-5d5d222f1830.webp",
+            "alt": "",
+            "width": 639,
+            "height": 558,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/7GOAeyecyEQqY12hHwvwXg/69877012458c9d42916b2a18e0e36a37/accordion-4-7abff9233556.webp",
+            "alt": "",
+            "width": 639,
+            "height": 558,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/5m9WKL1QJeiDrnxuL9pBux/f7336610c32283d86c71235c0d54ee16/figma.webp",
+            "alt": "",
+            "width": null,
+            "height": null,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/2xNJHobFMxrvAwj534sNMo/753fcd3beb5fd223d1d2ed918b868a5f/figma.svg",
+            "alt": "",
+            "width": null,
+            "height": 36,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/2so1SgbMPgAN2M091ep1YR/3c268f706e7a53fb79276b863e0c9436/mercedes-benz.webp",
+            "alt": "",
+            "width": null,
+            "height": null,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/55wg5e2VhUvAbJBG0coTRy/9ced78d7b1f86bc72f214401ad57e69e/mercedes-benz.svg",
+            "alt": "",
+            "width": null,
+            "height": 42,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/6qeISSuZ9JWsaytftY1gqk/bd5f4532732d5cf163c8e1a2557f42ba/mercado-libre.webp",
+            "alt": "",
+            "width": null,
+            "height": null,
+            "loading": "lazy"
+          },
+          {
+            "src": "https://images.ctfassets.net/8aevphvgewt8/1kTDnd4nwOET5gPSpPk5z9/dc7d84e7c31e4ece4a9db441728c8e97/mercado-libre.svg",
+            "alt": "",
+            "width": null,
+            "height": 37,
+            "loading": "lazy"
+          }
+        ]
+      },
+      "content": {
+        "wordCount": 878,
+        "paragraphCount": 28,
+        "tableCount": 0,
+        "forms": [
+          {
+            "id": "query-builder-test-form",
+            "action": "https://github.com/",
+            "method": "get",
+            "inputs": 1
+          },
+          {
+            "id": "code-search-feedback-form",
+            "action": "https://github.com/search/feedback",
+            "method": "post",
+            "inputs": 3
+          },
+          {
+            "id": "custom-scopes-dialog-form",
+            "action": "https://github.com/search/custom_scopes",
+            "method": "post",
+            "inputs": 5
+          },
+          {
+            "id": "",
+            "action": "https://github.com/signup",
+            "method": "get",
+            "inputs": 2
+          },
+          {
+            "id": "",
+            "action": "https://github.com/signup",
+            "method": "get",
+            "inputs": 2
+          }
+        ]
+      },
+      "assets": {
+        "scripts": 52,
+        "inlineScripts": 7,
+        "stylesheets": 35,
+        "inlineStyles": 5,
+        "totalDOMNodes": 1906
+      },
+      "hreflang": [
+        {
+          "lang": "en-us",
+          "href": "https://github.com"
+        },
+        {
+          "lang": "pt-br",
+          "href": "https://github.com?locale=pt-br"
+        },
+        {
+          "lang": "es-419",
+          "href": "https://github.com?locale=es-419"
+        },
+        {
+          "lang": "ja",
+          "href": "https://github.com?locale=ja"
+        },
+        {
+          "lang": "ko-kr",
+          "href": "https://github.com?locale=ko-kr"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://github.com/"
+        }
+      ]
+    },
+    "files": {
+      "html": "github.html",
+      "screenshot": "github.png"
     },
     "status": "success",
     "error": null,
-    "durationMs": 5500
+    "durationMs": 10229
   }
 ]
