@@ -2,7 +2,7 @@
   {
     "name": "cmlabs",
     "url": "https://cmlabs.co",
-    "crawledAt": "2026-04-24T12:19:17.504Z",
+    "crawledAt": "2026-04-24T12:33:11.942Z",
     "detectedType": "ssr",
     "techStack": [
       "Bootstrap",
@@ -767,7 +767,7 @@
         ]
       },
       "content": {
-        "wordCount": 1018,
+        "wordCount": 1189,
         "paragraphCount": 273,
         "tableCount": 0,
         "forms": [
@@ -873,12 +873,12 @@
     },
     "status": "success",
     "error": null,
-    "durationMs": 10615
+    "durationMs": 10216
   },
   {
     "name": "sequence",
     "url": "https://sequence.day",
-    "crawledAt": "2026-04-24T12:19:28.130Z",
+    "crawledAt": "2026-04-24T12:33:22.049Z",
     "detectedType": "ssr",
     "techStack": [
       "Service Worker"
@@ -1481,12 +1481,12 @@
     },
     "status": "success",
     "error": null,
-    "durationMs": 6609
+    "durationMs": 6428
   },
   {
     "name": "github",
     "url": "https://github.com",
-    "crawledAt": "2026-04-24T12:19:34.723Z",
+    "crawledAt": "2026-04-24T12:33:28.466Z",
     "detectedType": "pwa",
     "techStack": [
       "Shopify",
@@ -1587,184 +1587,184 @@
           },
           {
             "href": "https://github.com/features/copilot",
-            "text": "GitHub CopilotWrite better code with AI",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/features/spark",
-            "text": "GitHub SparkBuild and deploy intelligent apps",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/features/models",
-            "text": "GitHub ModelsManage and compare prompts",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/mcp",
-            "text": "MCP RegistryNewIntegrate external tools",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/features/actions",
-            "text": "ActionsAutomate any workflow",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/features/codespaces",
-            "text": "CodespacesInstant dev environments",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/features/issues",
-            "text": "IssuesPlan and track work",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/features/code-review",
-            "text": "Code ReviewManage code changes",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/security/advanced-security",
-            "text": "GitHub Advanced SecurityFind and fix vulnerabilities",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/security/advanced-security/code-security",
-            "text": "Code securitySecure your code as you build",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/security/advanced-security/secret-protection",
-            "text": "Secret protectionStop leaks before they start",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/why-github",
-            "text": "Why GitHub",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/marketplace",
-            "text": "Marketplace",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/features",
-            "text": "View all features",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/enterprise",
-            "text": "Enterprises",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/team",
-            "text": "Small and medium teams",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/enterprise/startups",
-            "text": "Startups",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/solutions/industry/nonprofits",
-            "text": "Nonprofits",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/solutions/use-case/app-modernization",
-            "text": "App Modernization",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/solutions/use-case/devsecops",
-            "text": "DevSecOps",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/solutions/use-case/devops",
-            "text": "DevOps",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/solutions/use-case/ci-cd",
-            "text": "CI/CD",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/solutions/use-case",
-            "text": "View all use cases",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/solutions/industry/healthcare",
-            "text": "Healthcare",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/solutions/industry/financial-services",
-            "text": "Financial services",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/solutions/industry/manufacturing",
-            "text": "Manufacturing",
+            "text": "",
             "rel": ""
           },
           {
             "href": "https://github.com/solutions/industry/government",
-            "text": "Government",
+            "text": "",
             "rel": ""
           }
         ],
         "external": [
           {
             "href": "https://docs.github.com/",
-            "text": "Documentation",
+            "text": "",
             "rel": "noreferrer"
           },
           {
             "href": "https://github.blog/",
-            "text": "Blog",
+            "text": "",
             "rel": "noreferrer"
           },
           {
             "href": "https://github.blog/changelog",
-            "text": "Changelog",
+            "text": "",
             "rel": "noreferrer"
           },
           {
             "href": "https://skills.github.com/",
-            "text": "GitHub Skills",
+            "text": "",
             "rel": "noreferrer"
           },
           {
             "href": "https://support.github.com/",
-            "text": "Customer support",
+            "text": "",
             "rel": "noreferrer"
           },
           {
             "href": "https://securitylab.github.com/",
-            "text": "Security Lab",
+            "text": "",
             "rel": "noreferrer"
           },
           {
             "href": "https://maintainers.github.com/",
-            "text": "Maintainer Community",
+            "text": "",
             "rel": "noreferrer"
           },
           {
             "href": "https://stars.github.com/",
-            "text": "GitHub Stars",
+            "text": "",
             "rel": "noreferrer"
           },
           {
             "href": "https://archiveprogram.github.com/",
-            "text": "Archive Program",
+            "text": "",
             "rel": "noreferrer"
           },
           {
@@ -2113,11 +2113,11 @@
         ]
       },
       "assets": {
-        "scripts": 52,
+        "scripts": 57,
         "inlineScripts": 7,
         "stylesheets": 35,
         "inlineStyles": 5,
-        "totalDOMNodes": 1906
+        "totalDOMNodes": 1911
       },
       "hreflang": [
         {
@@ -2152,6 +2152,6 @@
     },
     "status": "success",
     "error": null,
-    "durationMs": 10229
+    "durationMs": 8840
   }
 ]

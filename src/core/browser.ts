@@ -1,6 +1,7 @@
-const chalk = require('../utils/logger');
+import { Browser, BrowserContext, chromium } from 'playwright';
+import log from '../utils/logger';
 
-const BROWSER_ARGS = [
+const BROWSER_ARGS: string[] = [
   '--no-sandbox',
   '--disable-setuid-sandbox',
   '--disable-blink-features=AutomationControlled',
@@ -14,24 +15,20 @@ const DEFAULT_CONTEXT_OPTIONS = {
     '(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36',
   locale: 'id-ID',
   timezoneId: 'Asia/Jakarta',
-};
+} as const;
 
 /**
  * Launch a stealth headless Chromium browser.
- * @param {import('playwright').BrowserType} chromium
- * @returns {Promise<import('playwright').Browser>}
  */
-async function launchBrowser(chromium) {
-  chalk.info('Launching Chromium (headless)...');
+export async function launchBrowser(): Promise<Browser> {
+  log.info('Launching Chromium (headless)...');
   return chromium.launch({ headless: true, args: BROWSER_ARGS });
 }
 
 /**
  * Create a new browser context with realistic settings.
- * @param {import('playwright').Browser} browser
- * @returns {Promise<import('playwright').BrowserContext>}
  */
-async function createContext(browser) {
+export async function createContext(browser: Browser): Promise<BrowserContext> {
   const context = await browser.newContext(DEFAULT_CONTEXT_OPTIONS);
 
   // Mask webdriver fingerprint
@@ -41,5 +38,3 @@ async function createContext(browser) {
 
   return context;
 }
-
-module.exports = { launchBrowser, createContext };

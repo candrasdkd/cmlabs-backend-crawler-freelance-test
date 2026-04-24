@@ -1,14 +1,12 @@
 /**
  * CLI Entry Point
- * Run: node index.js
- *      npm run crawl
+ * Run: ts-node index.ts
  */
-const path = require('path');
-const { performance } = require('perf_hooks');
-const { crawlMany, OUT_DIR } = require('./src/services/crawlerService');
-const { DEFAULT_TARGETS } = require('./src/config/targets');
-const { saveJson } = require('./src/utils/fileHelper');
-const log = require('./src/utils/logger');
+import path from 'path';
+import { performance } from 'perf_hooks';
+import { crawlMany, OUT_DIR } from './src/services/crawlerService';
+import { DEFAULT_TARGETS } from './src/config/targets';
+import log from './src/utils/logger';
 
 async function main() {
   console.log('\n\x1b[1m🕷️  Node Crawler — SPA / SSR / PWA\x1b[0m');

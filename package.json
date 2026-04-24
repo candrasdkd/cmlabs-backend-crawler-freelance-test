@@ -4,15 +4,30 @@
   "description": "Web crawler API — support SPA, SSR, dan PWA menggunakan Playwright",
   "main": "index.js",
   "scripts": {
-    "crawl": "node index.js",
-    "start": "node server.js",
-    "dev": "node server.js"
+    "crawl": "ts-node index.ts",
+    "start": "ts-node server.ts",
+    "dev": "ts-node server.ts",
+    "build": "tsc"
   },
-  "keywords": ["crawler", "playwright", "spa", "ssr", "pwa", "scraper", "express"],
+  "keywords": [
+    "crawler",
+    "playwright",
+    "spa",
+    "ssr",
+    "pwa",
+    "scraper",
+    "express"
+  ],
   "author": "",
   "license": "ISC",
   "dependencies": {
     "express": "^4.18.2",
     "playwright": "^1.59.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
   }
 }
