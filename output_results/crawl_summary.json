@@ -1,0 +1,59 @@
+[
+  {
+    "name": "cmlabs",
+    "url": "https://cmlabs.co",
+    "detectedType": "ssr",
+    "htmlFile": "cmlabs.html",
+    "screenshotFile": "cmlabs.png",
+    "metadata": {
+      "title": "Professional and Reliable SEO Agency Indonesia - cmlabs",
+      "h1": [
+        "cmlabs SEO Agency Indonesia:\nSupervene Search Odyssey"
+      ],
+      "description": "cmlabs is an SEO Agency Indonesia offering various services to enhance your organic traffic, visibility, and authority. Be the market leader now!",
+      "linkCount": 464,
+      "hasManifest": false
+    },
+    "status": "success",
+    "error": null,
+    "durationMs": 12621
+  },
+  {
+    "name": "sequence",
+    "url": "https://sequence.day",
+    "detectedType": "ssr",
+    "htmlFile": "sequence.html",
+    "screenshotFile": "sequence.png",
+    "metadata": {
+      "title": "Comprehensive Digital Solutions for Your Business | Sequence",
+      "h1": [
+        "Tech Solutions to Elevate Your Business"
+      ],
+      "description": "Get customized, high-quality technology solutions supported by a team of experts. Digital transformation of your business with Sequence.",
+      "linkCount": 47,
+      "hasManifest": false
+    },
+    "status": "success",
+    "error": null,
+    "durationMs": 9923
+  },
+  {
+    "name": "react_docs",
+    "url": "https://react.dev",
+    "detectedType": "pwa",
+    "htmlFile": "react_docs.html",
+    "screenshotFile": "react_docs.png",
+    "metadata": {
+      "title": "React",
+      "h1": [
+        "React"
+      ],
+      "description": "React is the library for web and native user interfaces. Build user interfaces out of individual pieces called components written in JavaScript. React is designed to let you seamlessly combine components written by independent people, teams, and organizations.",
+      "linkCount": 106,
+      "hasManifest": true
+    },
+    "status": "success",
+    "error": null,
+    "durationMs": 5500
+  }
+]

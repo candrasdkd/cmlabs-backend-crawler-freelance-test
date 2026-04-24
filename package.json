@@ -1,0 +1,18 @@
+{
+  "name": "node-crawler",
+  "version": "1.0.0",
+  "description": "Web crawler API yang mendukung SPA, SSR, dan PWA menggunakan Playwright",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "crawl": "node index.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["crawler", "playwright", "spa", "ssr", "pwa", "scraper"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "playwright": "^1.59.1"
+  }
+}
