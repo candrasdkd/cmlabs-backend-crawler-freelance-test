@@ -1,95 +1,84 @@
-# 🕷️ Node Crawler — SPA / SSR / PWA
+# 🕷️ Modern TypeScript Web Crawler (v2.0)
 
-Web crawler berbasis **Playwright** yang mampu meng-crawl website modern (SPA, SSR, PWA) dan menyimpan hasil render HTML-nya ke file.
+Crawler web tingkat lanjut berbasis **TypeScript** dan **Playwright** yang dirancang khusus untuk menangani website modern (SPA, SSR, dan PWA). Dilengkapi dengan deteksi otomatis teknologi website dan ekstraksi data SEO yang sangat kaya.
 
-## ✨ Fitur
+## 🚀 Fitur Utama
 
-- ✅ Support **SPA** (React, Vue, Angular, dsb.)
-- ✅ Support **SSR** (Next.js, Nuxt, Laravel Blade, dsb.)
-- ✅ Support **PWA** (Progressive Web App)
-- ✅ Auto-detect tipe website (SPA/SSR/PWA)
-- ✅ Simpan hasil **full-rendered HTML** ke file
-- ✅ Simpan **screenshot** per website
-- ✅ **REST API** dengan Express (`server.js`)
-- ✅ **CLI** runner (`index.js`)
+-   **Auto-Detection**: Mendeteksi secara cerdas apakah website bertipe **SPA** (React/Vue), **SSR** (Next.js/Nuxt), atau **PWA**.
+-   **Rich Data Extraction**: Mengambil data SEO lengkap (Meta tags, OG, Twitter Card, JSON-LD), struktur heading (H1-H6), analisis link (Internal/External), hingga analisis gambar.
+-   **Stealth Mode**: Konfigurasi browser khusus untuk meminimalkan deteksi bot oleh sistem keamanan website.
+-   **REST API Ready**: Dilengkapi dengan server Express untuk menjalankan crawling via HTTP request.
+-   **Clean Architecture**: Kode terstruktur rapi dan mudah dikembangkan lebih lanjut.
+-   **Artifacts**: Otomatis menyimpan hasil render final ke dalam file `.html` dan mengambil screenshot `.png`.
 
-## 📂 Struktur Project
+---
 
-```
-node-crawler/
-├── crawler.js          # Core crawler module (Playwright)
-├── server.js           # Express REST API server
-├── index.js            # CLI runner
-├── output_results/     # Hasil crawl disimpan di sini
-│   ├── cmlabs.html
-│   ├── sequence.html
-│   ├── react_docs.html
-│   ├── *.png
-│   └── crawl_summary.json
-└── package.json
-```
+## 🛠️ Persyaratan
+- Node.js (v18 ke atas)
+- npm
 
-## 🚀 Cara Pakai
+## 📦 Instalasi
 
-### Install Dependensi
+1.  Clone repository dan masuk ke folder project.
+2.  Install dependensi:
+    ```bash
+    npm install
+    ```
+3.  Install browser Playwright:
+    ```bash
+    npx playwright install chromium
+    ```
+
+---
+
+## 💻 Cara Penggunaan
+
+### 1. Mode CLI (Jalankan Langsung)
+Untuk melakukan crawling pada target default (CMLabs, Sequence, GitHub):
 ```bash
-npm install
-npx playwright install chromium
-```
-
-### Mode 1 — CLI (Crawl 3 Default Target)
-```bash
-node index.js
-# atau
 npm run crawl
 ```
 
-### Mode 2 — REST API Server
+### 2. Mode API Server
+Untuk menjalankan server API:
 ```bash
-node server.js
-# atau
-npm start
+npm run dev
 ```
+Server akan berjalan di `http://localhost:3000`.
 
-## 🌐 API Endpoints
+---
+
+## 🌐 Dokumentasi API
 
 | Method | Endpoint | Deskripsi |
-|--------|----------|-----------|
-| `GET` | `/health` | Health check |
-| `POST` | `/crawl` | Crawl custom URL |
-| `GET` | `/crawl/preset` | Crawl 3 target default |
-| `GET` | `/results` | List semua file HTML |
-| `GET` | `/results/:file` | Buka file HTML hasil crawl |
+| :--- | :--- | :--- |
+| `POST` | `/crawl` | Crawl daftar URL kustom (kirim lewat JSON body) |
+| `GET` | `/crawl/preset` | Crawl target default secara instan |
+| `GET` | `/results` | Melihat daftar file HTML hasil crawl |
+| `GET` | `/results/summary` | Mengambil ringkasan data JSON terakhir |
+| `GET` | `/results/:file` | Membuka file HTML hasil render langsung di browser |
+| `GET` | `/health` | Cek status kesehatan server |
 
-### Contoh: POST /crawl
-```bash
-curl -X POST http://localhost:3000/crawl \
-  -H "Content-Type: application/json" \
-  -d '{
-    "targets": [
-      { "name": "github", "url": "https://github.com" }
-    ]
-  }'
+---
+
+## 📁 Struktur Direktori
+
+```text
+node-crawler/
+├── src/
+│   ├── api/          # Layer Interface (Express App, Routes, Middlewares)
+│   ├── core/         # Layer Logika Inti (Browser, Detector, Extractor)
+│   ├── services/     # Layer Orchestrator (Crawler Logic)
+│   ├── types/        # Definisi Type & Interface TypeScript
+│   ├── utils/        # Fungsi Pembantu (Logger, File Helper)
+│   └── config/       # Konfigurasi Target & Environment
+├── output_results/   # Tempat penyimpanan hasil (.html, .png, .json)
+├── index.ts          # Entry point CLI
+├── server.ts         # Entry point API Server
+└── tsconfig.json     # Konfigurasi TypeScript
 ```
 
-### Contoh Response
-```json
-{
-  "message": "Crawling selesai",
-  "totalTargets": 1,
-  "success": 1,
-  "failed": 0,
-  "results": [...],
-  "htmlFiles": [
-    { "name": "github", "url": "/results/github.html" }
-  ]
-}
-```
+---
 
-## 🎯 Website yang Sudah Di-Crawl
-
-| Website | URL | Tipe |
-|---------|-----|------|
-| cmlabs | https://cmlabs.co | SSR |
-| sequence | https://sequence.day | SSR |
-| react.dev | https://react.dev | SPA |
+## 📝 Lisensi
+Project ini dibuat untuk tujuan pembelajaran dan pengembangan tools SEO yang lebih cerdas.

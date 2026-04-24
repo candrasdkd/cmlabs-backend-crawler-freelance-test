@@ -14,6 +14,6 @@ export const DEFAULT_TARGETS: CrawlTarget[] = [
   {
     name: 'github',
     url: 'https://github.com',
-    hint: 'ssr' as WebsiteType, // GitHub — hybrid SSR + SPA (Turbo), data-rich
+    hint: 'ssr' as WebsiteType,
   },
 ];

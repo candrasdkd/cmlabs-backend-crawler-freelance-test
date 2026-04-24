@@ -3,7 +3,6 @@
  * Run: ts-node server.ts
  */
 import app from './src/api/app';
-import log from './src/utils/logger';
 
 const PORT = process.env.PORT || 3000;
 
